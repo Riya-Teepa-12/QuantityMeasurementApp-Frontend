@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Auth UI</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <div class="left-panel">
+    <img src="https://img.icons8.com/?size=100&id=GKq5z6VHGC3o&format=png&color=000000" alt="logo" />
+    <h2>QuantityMeasurement<br>App</h2>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right-panel">
+
+    <div class="tabs">
+      <span id="loginTab" class="active">LOGIN</span>
+      <span id="signupTab">SIGNUP</span>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm" class="form active" onsubmit="return false;">
+      <label>Email Id</label>
+      <input type="email" id="loginEmail" required />
+
+      <label>Password</label>
+      <div class="password-field">
+        <input type="password" id="loginPassword" autocomplete="new-password" required />
+        <span class="eye">👁️</span>
+      </div>
+
+      <button type="button" onclick="login()">Login</button>
+      <!-- GOOGLE LOGIN -->
+<div id="g_id_onload"
+     data-client_id= "1007689027047-vpjcbjjcpgsi6g6lkp6p9gfhn7ap4ekd.apps.googleusercontent.com"
+     data-callback="handleCredentialResponse">
+</div>
+
+<div class="g_id_signin" data-type="standard"></div>
+
+    </form>
+
+    <!-- SIGNUP FORM -->
+    <form id="signupForm" class="form" onsubmit="return false;">
+      <label>Full Name</label>
+      <input type="text" id="name" required />
+
+      <label>Email Id</label>
+      <input type="email" id="email" required />
+
+      <label>Password</label>
+      <div class="password-field">
+        <input type="password" id="password" autocomplete="new-password" required />
+        <span class="eye">👁️</span>
+      </div>
+
+      <label>Mobile Number</label>
+      <input type="text" id="mobile" required />
+
+      <button type="button" onclick="signup()">Signup</button>
+    </form>
+
+  </div>
+
+</div>
+
+<script src="../js/login.js"></script>
+</body>
+</html>

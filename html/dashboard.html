@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>Welcome To Quantity Measurement</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+  <h4>CHOOSE TYPE</h4>
+
+  <div class="types">
+    <div class="card active length-card" onclick="selectType('length', this)">
+      <div class="card-content">
+        <i class="fas fa-ruler-combined"></i>
+        <p>length</p>
+      </div>
+    </div>
+    <div class="card weight-card" onclick="selectType('weight', this)">
+      <div class="card-content">
+        <i class="fas fa-weight"></i>
+        <p>weight</p>
+      </div>
+    </div>
+    <div class="card temperature-card" onclick="selectType('temperature', this)">
+      <div class="card-content">
+        <i class="fas fa-thermometer-half"></i>
+        <p>temperature</p>
+      </div>
+    </div>
+    <div class="card volume-card" onclick="selectType('volume', this)">
+      <div class="card-content">
+        <i class="fas fa-droplet"></i>
+        <p>volume</p>
+      </div>
+    </div>
+  </div>
+
+  <h4>CHOOSE ACTION</h4>
+
+  <div class="actions">
+    <button onclick="setAction('comparison', this)">comparison</button>
+    <button onclick="setAction('conversion', this)">conversion</button>
+    <button onclick="setAction('arithmetic', this)" class="active">arithmetic</button>
+  </div>
+
+  <!-- INPUT SECTION -->
+  <div class="inputs">
+    <div class="box">
+      <label>FROM</label>
+      <input type="number" id="fromValue" value="1">
+      <select id="fromUnit"></select>
+    </div>
+
+    <div class="box">
+      <label>TO</label>
+      <input type="number" id="toValue" value="1000">
+      <select id="toUnit"></select>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="result" id="result"></div>
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>
