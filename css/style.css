@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #cfd4dd;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  width: 380px;
+  height: 420px;
+  background: #e6e6e6;
+  border-radius: 12px 0 0 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.left-panel img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.left-panel h2 {
+  text-align: center;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  width: 350px;
+  background: #f2f2f2;
+  padding: 25px;
+  border-radius: 12px;
+  margin-left: -30px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.tabs span {
+  cursor: pointer;
+  color: #1f3b5c;
+}
+
+.tabs .active {
+  color: #b33a3a;
+  border-bottom: 2px solid #b33a3a;
+}
+
+/* FORM */
+.form {
+  display: none;
+  padding-right: 50px;
+  padding-left: 20px;
+}
+
+.form.active {
+  display: block;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  color: #2c3e50;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* PASSWORD FIELD */
+.password-field {
+  position: relative;
+}
+
+.password-field .eye {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  cursor: pointer;
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #a83232;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button.google {
+  margin-top: 10px;
+}
+
+.g_id_signin {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+}
